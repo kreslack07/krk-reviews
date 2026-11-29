@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<!-- krk-analytics -->
+<script async src="/krk-reviews/krk-analytics.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AI Back Office — your paperwork prepared before you sit down — KRK Studio</title>
+<meta name="description" content="Overdue invoices chased, bills captured, books reconciled, payment runs and statements staged, appointments offered. We prepare all of it; you press the button. From A$79/month." />
+<style>
+  :root{
+    --bg:#0b0d10; --card:#14181d; --line:#232a33; --text:#e8edf3; --muted:#96a2b1;
+    --accent:#c8ff4d; --accent-ink:#101408; --warn:#ffb454;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:-.02em;font-size:18px}
+  .dot{width:10px;height:10px;border-radius:3px;background:var(--accent)}
+  .hero{padding:72px 0 40px}
+  h1{font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 18px;max-width:20ch}
+  .lede{color:var(--muted);font-size:clamp(17px,2vw,20px);max-width:60ch;margin:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;padding:24px 0 8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;
+    display:flex;flex-direction:column;gap:12px}
+  .card h3{font-size:18px;margin:0;letter-spacing:-.01em}
+  .price{font-size:28px;font-weight:700;letter-spacing:-.02em}
+  .price span{font-size:14px;font-weight:500;color:var(--muted)}
+  .card ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  .card li{margin:4px 0}
+  .buy{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:8px;
+    background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;
+    padding:12px 16px;border-radius:10px;border:1px solid transparent}
+  .buy:hover{filter:brightness(1.06)}
+  .buy.alt{background:transparent;color:var(--text);border-color:var(--line)}
+  .note{color:var(--muted);font-size:13.5px;margin:8px 0 0}
+  section{padding:40px 0}
+  h2.sec{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0 0 14px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .step{border-left:2px solid var(--accent);padding-left:14px}
+  .step b{display:block;margin-bottom:4px}
+  .step p{margin:0;color:var(--muted);font-size:14.5px}
+  .feature{border-color:var(--accent)}
+  .feature .price{color:var(--accent)}
+  .promise{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:12px;padding:20px 22px;margin:26px 0}
+  .promise h3{margin:0 0 8px;font-size:17px}
+  .promise p{margin:0;color:var(--muted);font-size:15px}
+  .never{border-left-color:var(--warn)}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+  th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+  td.num{text-align:right;font-variant-numeric:tabular-nums}
+  footer{border-top:1px solid var(--line);padding:26px 0 48px;color:var(--muted);font-size:13.5px}
+  .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> KRK Studio</div>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <h1>Your paperwork, prepared before you sit down.</h1>
+  <p class="lede">
+    Overdue invoices chased. Bills captured. Books reconciled against your bank. Payment runs and
+    customer statements staged. Appointments offered. Every morning it is already done and waiting
+    for your yes — and <strong>nothing goes anywhere until you say so</strong>.
+  </p>
+
+  <div class="promise">
+    <h3>We prepare it. You press the button. Always.</h3>
+    <p>
+      Every job on this page is <strong>read-only</strong>. The system reads your numbers, drafts the
+      work and hands it to you. It cannot send an email, post to your ledger, pay a bill, or book an
+      appointment. That is not a setting you can accidentally turn off — the read-only guard is
+      enforced in code and tested on every release. You stay the one who presses the button, which is
+      exactly why this is safe to point at your business.
+    </p>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <h2 class="sec">Start with one job — add the rest when it proves its number</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Invoice chasing</h3>
+        <div class="price">A$79 <span>/ month</span></div>
+        <ul>
+          <li>Every overdue invoice gets a reminder drafted</li>
+          <li>Tone matched to that customer's real payment history — gentle to the ones who never
+              miss, firmer to the repeat late-payers</li>
+          <li>Each draft cites the actual invoice, amount and due date</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/aFa4gz5ZAdvr9Yj98A67S0n">Start — A$79/month</a>
+        <p class="note">Number it moves: days sales outstanding.</p>
+      </div>
+
+      <div class="card">
+        <h3>Document &amp; invoice intake</h3>
+        <div class="price">A$99 <span>/ month</span></div>
+        <ul>
+          <li>Bills and invoices turned into structured records</li>
+          <li>Every value traced to the line it came from</li>
+          <li>Arithmetic checked: if subtotal + GST doesn't equal the total, you are told — with the
+              exact difference</li>
+          <li>A scan it cannot read is reported, never guessed at</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/00w4gzds2fDzc6racE67S0o">Start — A$99/month</a>
+        <p class="note">Number it moves: invoices captured per month, and the OCR failure rate.</p>
+      </div>
+
+      <div class="card">
+        <h3>Bookkeeping &amp; reconciliation</h3>
+        <div class="price">A$199 <span>/ month</span></div>
+        <ul>
+          <li>Your ledger matched to your bank feed</li>
+          <li>Matches graded: exact, strong, or "needs your eye"</li>
+          <li>Everything that does not line up is reported as such — never force-matched to look tidy</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/28EdR9cnYfDz4DZ84w67S0r">Start — A$199/month</a>
+        <p class="note">Number it moves: unreconciled lines.</p>
+      </div>
+
+      <div class="card">
+        <h3>AP / AR drafting</h3>
+        <div class="price">A$149 <span>/ month</span></div>
+        <ul>
+          <li>Payment runs built and staged, with remittance advice per supplier</li>
+          <li>Customer statements with ageing: current, 1–30, 31–60, 61–90, 90+</li>
+          <li>Duplicate bills and overdue items flagged, never quietly dropped</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/aFa00j0Fgdvr8Uf70s67S0q">Start — A$149/month</a>
+        <p class="note">Number it moves: bills staged awaiting your approval.</p>
+      </div>
+
+      <div class="card">
+        <h3>Appointment scheduling</h3>
+        <div class="price">A$99 <span>/ month</span></div>
+        <ul>
+          <li>Free slots worked out from your real availability</li>
+          <li>Tells you when your own calendar is <em>already</em> double-booked</li>
+          <li>Confirmation drafted, and a reminder cadence set from that customer's actual no-show
+              history</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/7sYdR9cnY7735I370s67S0p">Start — A$99/month</a>
+        <p class="note">Number it moves: appointments offered, and your no-show rate.</p>
+      </div>
+
+      <div class="card feature">
+        <h3>AI Back Office — all six</h3>
+        <div class="price">A$499 <span>/ month</span></div>
+        <ul>
+          <li>Every job above, on one monthly invoice</li>
+          <li>About 20% less than buying them separately</li>
+          <li>One monthly report: what was prepared, what you approved, and the number each job moved</li>
+        </ul>
+        <a class="buy" href="https://buy.stripe.com/cNi28rew60IF1rN5Wo67S0s">Start — A$499/month</a>
+        <p class="note">Buying separately: A$625/month.</p>
+      </div>
+
+    </div>
+    <p class="note">
+      Monthly, cancel any time. If a job does not move its number in the first month, tell us and we
+      will tell you whether to keep it — honestly.
+    </p>
+  </section>
+</div>
+
+<div class="wrap">
+  <section>
+    <h2 class="sec">What we will never do</h2>
+    <div class="promise never">
+      <h3>The things this system cannot do, on purpose</h3>
+      <p>
+        It does not send anything to your customers. It does not post to your ledger. It does not pay a
+        bill or move money between accounts. It does not book an appointment. It does not give tax,
+        legal or financial advice. Those actions are yours, by design and by policy — we built it this
+        way because <em>"the agent prepares the action and a human approves it"</em> is the only
+        responsible shape for software that touches somebody's books.
+      </p>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section>
+    <h2 class="sec">How it works</h2>
+    <div class="steps">
+      <div class="step"><b>1 — Start with one job</b><p>Pick the one that hurts most. Most people start with
+        invoice chasing, because the money is already owed and the work is already late.</p></div>
+      <div class="step"><b>2 — You connect, read-only</b><p>We get a read-only view of the ledger, mailbox
+        or calendar that job needs. No write access is requested, ever.</p></div>
+      <div class="step"><b>3 — It runs every morning</b><p>The drafts are waiting on your dashboard before
+        your first coffee. Review, edit if you like, then send or approve.</p></div>
+      <div class="step"><b>4 — You get the number</b><p>Once a month: what was prepared, what you
+        approved, and the number the job moved. No number, no keep.</p></div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section>
+    <h2 class="sec">Not sure which one? Start with the audit.</h2>
+    <p class="lede" style="max-width:60ch">
+      The 48-hour audit measures exactly what is slowing your business down — and then tells you which
+      of the jobs above would pay for itself first, and which would not.
+    </p>
+    <p style="margin-top:18px">
+      <a class="buy" style="display:inline-flex;padding:14px 20px" href="audit-48h-order.html">
+        Get the 48-Hour AI &amp; SEO Website Audit — A$49</a>
+    </p>
+    <p class="note">
+      Or email <a href="mailto:kreslack07@gmail.com?subject=AI%20Back%20Office%20-%20what%20my%20paperwork%20looks%20like">kreslack07@gmail.com</a>
+      and tell us what your paperwork looks like on a Monday morning.
+    </p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap row">
+    <div>KRK Studio — ABN 71 770 320 895 — Caringbah NSW, Australia</div>
+    <div>Read-only. Drafts only. You press the button.</div>
+  </div>
+</footer>
+</body>
+</html>
