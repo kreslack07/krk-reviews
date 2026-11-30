@@ -53,8 +53,8 @@
         <a href="https://kreslack07.github.io/krk-reviews/" class="back-link">← Back to All Reviews</a>
 
         <article>
-            <h2>SaaS Boilerplate Template - Full-Stack Startup Kit</h2>
-            <div class="price">A$29 | <a href="https://buy.stripe.com/cNi6oHew60IF9Yj84w67S06" class="gumroad" target="_blank" style="color:#007cba;">Buy Now on Gumroad</a></div>
+            <h2>What is inside the SaaS Boilerplate Template</h2>
+            <div class="price">A$29 | <a href="https://buy.stripe.com/cNi6oHew60IF9Yj84w67S06" class="gumroad" target="_blank" style="color:#007cba;">Buy now — A$29</a></div>
             <p>Production-ready SaaS boilerplate with React frontend, Node.js API, authentication, billing, and deployment configs. Includes user management, subscription tiers, Stripe integration, and admin dashboard. Save 200+ hours of development time. Full source code included.</p>
             
             <div class="features">
@@ -84,17 +84,35 @@
                 </div>
             </div>
             
-            <p><strong>Stack:</strong> React 18, Node.js 20, TypeScript, PostgreSQL, Prisma, Stripe, Tailwind CSS | <strong>Instant download</strong></p>
+            <p>The six blocks are wired together rather than left as separate examples: the auth layer is what the billing layer keys off, and the admin dashboard reads the subscription and revenue data Stripe returns, so a new tier shows up without a second integration.</p>
+            
+            <p><strong>Stack:</strong> React 18, Node.js 20, TypeScript, PostgreSQL, Prisma, Stripe, Tailwind CSS | <strong>Emailed as a .zip</strong></p>
             
             <ul>
-                <li>Instant download after purchase</li>
-                <li>30-day money-back guarantee via Gumroad</li>
-                <li>30% affiliate commission available</li>
+                <li>One-time A$29 payment, no subscription</li>
+                <li>Delivered by email as a .zip after purchase</li>
+                <li>Written spec and deployment runbook included</li>
             </ul>
             <div class="cta">
                 <a href="https://buy.stripe.com/cNi6oHew60IF9Yj84w67S06" class="gumroad" target="_blank">Get the SaaS Boilerplate — A$29</a>
                 <a href="https://www.amazon.com/s?k=SaaS+boilerplate+React+Node&tag=kreslack07-22" class="amazon" target="_blank">Search on Amazon</a>
             </div>
+
+            <h2>Who it suits, and who it does not</h2>
+            <p>It suits a developer or a small team who already has the idea and the first customer, and does not want to spend the first month on sign-up, password resets, Stripe webhooks and a billing portal. If you are comfortable in TypeScript and have deployed a Node application before, the codebase will read as familiar rather than as a course. It also suits freelancers and agencies who build the same subscription scaffolding for different clients and want a known starting point instead of an empty folder.</p>
+            <p>It does not suit someone who has never worked with a Node backend, database migrations or Stripe webhooks. This is a codebase to extend, not a no-code builder, and any hours saved on scaffolding become hours spent learning the stack. It is not a finished product either: there is no marketing site, no onboarding copy, no pricing page and no brand assets. And it is not a bespoke build — the checkout says so plainly, and if you want the work done for you, look elsewhere.</p>
+
+            <h2>Format and delivery</h2>
+            <p>One payment of A$29 in Australian dollars. Delivery is by email: a .zip containing the code, a written spec and a deployment runbook, sent after purchase. At checkout you are asked to describe what the micro-SaaS should do, and can optionally name a preferred stack. The reference stack described on this page is React 18, Node.js 20, TypeScript, PostgreSQL, Prisma, Stripe and Tailwind CSS.</p>
+            <p>Nothing is hosted for you and there is no subscription. You run it in your own accounts — your database, your Stripe keys, your hosting. Deployment configuration for Docker, Kubernetes, Vercel, Railway and AWS is included, with GitHub Actions pipelines already written, so the runbook has something concrete to point at.</p>
+
+            <h2>The first ten minutes</h2>
+            <p>Read the spec, then the runbook, then the database schema — in that order, and before you run anything. The spec tells you what the scaffold assumes; the runbook tells you what to create in Stripe and in your database before the first boot; the Prisma schema tells you what shape the data already has, which is the thing most likely to collide with your idea.</p>
+            <p>Then create the environment file, run the migrations, seed the database and start the app locally. If the seed data is intact you should be looking at a logged-in user on a trial subscription inside the first ten minutes. From there the next move is renaming the placeholder product and price in Stripe to your own, because the dashboard, the webhooks and the customer portal all read from those two objects.</p>
+
+            <h2>What it deliberately does not do</h2>
+            <p>It does not include a marketing site, landing page copy or a pricing strategy. There is no email provider, support desk, analytics or error tracking wired in, because those are choices better made once you know who the customer is. There is no mobile client and no app-store packaging.</p>
+            <p>It also does not include a bespoke build, custom features or a review of your own code, and no ongoing support arrangement is described at checkout. Security tooling is present — rate limiting, CORS, Helmet, input validation, and a Jest and Supertest suite — but hardening against a particular compliance standard is your job, and so is a penetration test before you take real money through it.</p>
         </article>
 
         <div class="mailchimp-box">
