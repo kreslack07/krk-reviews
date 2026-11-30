@@ -120,4 +120,63 @@
       gtag('event', 'purchase', pp);
     }
   }
+
+  /* ---- capture the buyer's email BEFORE the Stripe redirect --------------------------------
+     Why this exists: four Stripe sessions expired with `customer_email: ""`, so the recovery
+     module had nobody to contact — real buying intent with no way to follow it up. Stripe
+     Payment Links accept `?prefilled_email=`, which puts the address on the session from the
+     start, so an abandoned checkout carries it and a recovery email can actually be sent.
+     Rules: one field per page (every Stripe link on the page uses it), asked once per browser,
+     and a visitor who will not give an address is NEVER blocked — the plain link still works. */
+  (function () {
+    var KEY = 'krk_email';
+    var SEL = 'a[href*="buy.stripe.com"]';
+    function valid(v) { return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test((v || '').trim()); }
+    function remembered() { try { return window.localStorage.getItem(KEY) || ''; } catch (_) { return ''; } }
+    function remember(v) { try { window.localStorage.setItem(KEY, v); } catch (_) {} }
+
+    var input = null;
+    function buildField(first) {
+      if (input || !first || !first.parentNode) { return; }
+      var box = document.createElement('div');
+      box.setAttribute('data-krk-email-capture', '1');
+      box.style.cssText = 'margin:8px 0 4px;font-size:13px;line-height:1.4;';
+      var lab = document.createElement('label');
+      lab.style.cssText = 'display:block;opacity:.75;margin-bottom:3px;';
+      lab.textContent = 'Email — so we can send your receipt and deliver the work';
+      input = document.createElement('input');
+      input.type = 'email';
+      input.name = 'email';
+      input.autocomplete = 'email';
+      input.inputMode = 'email';
+      input.placeholder = 'you@company.com.au';
+      input.value = remembered();
+      input.style.cssText = 'width:100%;max-width:340px;padding:8px 10px;border:1px solid rgba(127,127,127,.5);' +
+        'border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:14px;';
+      input.addEventListener('input', function () { if (valid(input.value)) { remember(input.value.trim()); } });
+      box.appendChild(lab);
+      box.appendChild(input);
+      first.parentNode.insertBefore(box, first);
+    }
+
+    function ready() { buildField(document.querySelector(SEL)); }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', ready);
+    } else {
+      ready();
+    }
+
+    /* rewrite the destination at click time so the address rides on the Stripe session */
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest(SEL) : null;
+      if (!a) { return; }
+      var v = (input && input.value ? input.value : remembered()).trim();
+      if (!valid(v)) { return; }                       /* no email -> plain link, never block a sale */
+      remember(v);
+      var href = a.getAttribute('href') || a.href || '';
+      if (href.indexOf('prefilled_email=') > -1) { return; }
+      a.setAttribute('href', href + (href.indexOf('?') > -1 ? '&' : '?') +
+        'prefilled_email=' + encodeURIComponent(v));
+    }, true);
+  })();
 })();
