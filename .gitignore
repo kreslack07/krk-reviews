@@ -36,3 +36,7 @@ test_upload.mp4
 # Canonical copies live in AppData\Local\hermes\autonomous\deliverables\<slug>\<slug>.zip
 gumroad-deliverables/*.zip
 *.bak
+
+# local backups must never be served
+*.bak*
+*.orig
