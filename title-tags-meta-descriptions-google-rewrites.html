@@ -76,30 +76,140 @@
     <h1>Title Tags and Meta Descriptions: What Google Rewrites, and Why</h1>
     <div class="byline">Published 2026-11-21 &middot; By KRK Digital Products (ABN 71 770 320 895, Australia)</div>
     <article>
-<p>Two lines are visible in a search result before anyone clicks: the title link and the snippet. You write both in the page source, and Google can replace both when its own text is judged to represent the page better.</p>
-<p>This is the on-page half of our <a href="ai-seo-website-audit.html">48-hour AI &amp; SEO website audit</a>, written out so you can check it yourself.</p>
-<h2>A title element is a suggestion, not the title</h2>
-<p>Google's <a href="https://developers.google.com/search/docs/appearance/title-link">guide to title links</a> describes the title link as automated, and built from many sources: content in the <code>&lt;title&gt;</code> element, the main visual title on the page, heading elements such as <code>&lt;h1&gt;</code>, the <code>og:title</code> meta tag, other large and prominent text, anchor text, and <code>WebSite</code> structured data.</p>
-<p>That list explains a common complaint: a site edits its title element and the search result keeps the old wording. Google has to recrawl and reprocess the page before a change appears, which the same documentation puts at days to weeks. Requesting a recrawl speeds that along, but the title element is never the sole input.</p>
-<h2>How to write a title that survives the rewrite</h2>
-<p>The documented practices are short:</p>
+<p>Two lines of a search result are written by you and can still be replaced by Google: the title link and the snippet. You supply both in the page source. Google treats both as raw material.</p>
+<p>That is not a malfunction. Google's <a href="https://developers.google.com/search/docs/appearance/title-link">documentation on title links</a> states that the generation is &ldquo;completely automated&rdquo; and that the goal is &ldquo;to best represent and describe each result&rdquo;. A title element that does not do that job gets overruled by something that does.</p>
+<p>This page is the on-page half of our <a href="ai-seo-website-audit.html">48-hour AI &amp; SEO website audit</a>, written out so you can run the checks yourself.</p>
+
+<h2>Why Google rewrites titles at all</h2>
+<p>Start with what the title link is for. Google describes it as &ldquo;critical to giving users a quick insight into the content of a result and why it's relevant to their query&rdquo;, and notes it is &ldquo;often the primary piece of information people use to decide which result to click&rdquo;.</p>
+<p>Now consider how a title element is actually produced. It is written once, at build time, by whoever built the template. It does not know which query it will be shown against, what the page will contain three years later, or what the other pages on the site say. Google, by contrast, is assembling one result for one query from a page it has crawled. Where your static text serves that less well than something else on the page, Google uses the something else.</p>
+<p>Two consequences follow, and both matter more than the wording of any single title.</p>
+<p>First, the title element is one input among many, not the title. The documented sources are: content in <code>&lt;title&gt;</code> elements, the main visual title shown on the page, heading elements such as <code>&lt;h1&gt;</code>, content in <code>og:title</code> meta tags, other content that is large and prominent through style treatments, other text contained in the page, anchor text on the page, text within links that point to the page, and <code>WebSite</code> structured data.</p>
+<p>That list explains a complaint we hear constantly: a site edits its title element, refreshes the browser, and the search result keeps the old wording. The second consequence is that nothing is instant. Google states it &ldquo;has to recrawl and reprocess the page to notice updates to these sources, which may take a few days to a few weeks&rdquo;. Editing the source proves nothing on its own; <a href="crawl-indexation-check-small-business-website.html">recrawl and indexation</a> is a separate problem from copywriting, and it has to be solved first.</p>
+
+<h2>The triggers Google documents</h2>
+<p>The documentation names seven situations where the title link may be built from the page instead of from your markup. Read them as a checklist, because each one is a template fault rather than a writing fault &mdash; which is why the same fault appears on every page of a section at once.</p>
+
+<h3>Half-empty title elements</h3>
+<p>A title where part of the text is missing, for example <code>&lt;title&gt;| Site Name&lt;/title&gt;</code>. Google looks at information in header elements or other large and prominent text on the page to produce a title link instead, giving something like &ldquo;Product Name | Site Name&rdquo;. In practice this is a CMS field that failed to populate: a product with no name set, or a template rendering a separator with nothing in front of it.</p>
+
+<h3>Obsolete title elements</h3>
+<p>A page reused year after year for recurring information, where the title element was never updated to reflect the latest date. Google's example is a title reading &ldquo;2020 admissions criteria&rdquo; on a page whose visible heading says &ldquo;2021 admissions criteria&rdquo;; Google may detect the inconsistency and use the correct date from the visible title. Anything carrying a year, a season, an intake date or a price in the title belongs on a scheduled review, not on a one-off build.</p>
+
+<h3>Inaccurate title elements</h3>
+<p>A title that does not accurately reflect what the page is about. Google's example is a page titled &ldquo;Giant stuffed animals, teddy bears, polar bears&rdquo; that Google shortens to &ldquo;Stuffed animals&rdquo;. This is the version most small-business sites run into, because titles are frequently written from a keyword list rather than from the page that sits under them.</p>
+
+<h3>Micro-boilerplate text</h3>
+<p>Repeated boilerplate in the titles of a subset of pages. Google's example is a television site where several season pages share the identical title &ldquo;My so-called amazing TV show&rdquo; with no season number, so Google inserts the season number it can see in the large, prominent heading. For a service business the equivalent is six suburb pages all titled &ldquo;Plumbing Services | Business Name&rdquo;.</p>
+
+<h3>No clear main title</h3>
+<p>More than one large, prominent heading, with no obvious main one. Google may use the first heading as the title link. The documented remedy is to make the main heading distinctive from other text on the page &mdash; a larger font, or the title text in the first visible <code>&lt;h1&gt;</code> element.</p>
+
+<h3>Writing system or language mismatch</h3>
+<p>A title in a different script or language from the page's primary content. Google may generate a title link that better matches the primary content. On an Australian site this is uncommon but not unheard of: a bilingual template, or a machine-translated title left in place after the body copy was rewritten. See also <a href="hreflang-small-business-language-region-codes.html">hreflang and language codes</a> for the multi-language case.</p>
+
+<h3>Duplicated site name</h3>
+<p>Where a domain-level site name is already shown in the result, Google may omit the site name from the title link if it is repetitive. Appending &ldquo;| Your Business&rdquo; to every title is not wrong, but it is not a guarantee of anything either.</p>
+
+<h3>Worked example</h3>
+<p>The five rows below are the triggers in the order they usually turn up on a small-business crawl. The middle column is the title link Google may serve, following the documented behaviour in each case.</p>
+<table style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:0.92rem;">
+  <thead>
+    <tr>
+      <th style="text-align:left;padding:10px 12px;border-bottom:2px solid #007cba;color:#ffffff;vertical-align:top;">Weak title element</th>
+      <th style="text-align:left;padding:10px 12px;border-bottom:2px solid #007cba;color:#ffffff;vertical-align:top;">Title link Google may serve</th>
+      <th style="text-align:left;padding:10px 12px;border-bottom:2px solid #007cba;color:#ffffff;vertical-align:top;">Why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;"><code>&lt;title&gt;| KRK Digital Products&lt;/title&gt;</code></td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Product Name | KRK Digital Products</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Half-empty. Part of the title text is missing, so Google builds the link from prominent header text on the page.</td>
+    </tr>
+    <tr>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;"><code>&lt;title&gt;2025 SEO audit checklist&lt;/title&gt;</code> on a page whose heading reads 2026</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">2026 SEO audit checklist</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Obsolete. The page is reused each year and the title element was not updated, so the visible date wins.</td>
+    </tr>
+    <tr>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;"><code>&lt;title&gt;Giant stuffed animals, teddy bears, polar bears - Site Name&lt;/title&gt;</code></td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Stuffed animals - Site Name</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Inaccurate. The title does not reflect the page, so Google narrows it to the actual topic.</td>
+    </tr>
+    <tr>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;"><code>&lt;title&gt;Plumbing Services | Business Name&lt;/title&gt;</code> on six suburb pages</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Bondi Plumbing Services | Business Name</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Micro-boilerplate. Identical titles across a subset of pages, so Google inserts the distinguishing text it can see.</td>
+    </tr>
+    <tr>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">Two headings of equal visual weight, title element unrelated to either</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">The text of the first heading</td>
+      <td style="padding:10px 12px;border-bottom:1px solid #1f2937;vertical-align:top;">No clear main title. Google cannot tell which text is the page title, so it takes the first prominent heading.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>What a rewrite costs you in practice</h3>
+<p>The cost is not ranking. It is control of the one line a customer reads before deciding whether to click.</p>
 <ul>
-<li>Give <strong>every page</strong> a title in the <code>&lt;title&gt;</code> element.</li>
-<li>Keep the text <strong>descriptive and concise</strong>; avoid a vague label such as "Home" on the home page.</li>
-<li>Avoid <strong>keyword stuffing</strong>, because repeating the same terms makes a result look spammy.</li>
-<li>Avoid <strong>repeated or boilerplate titles</strong> across pages, since identical titles make pages indistinguishable.</li>
-<li><strong>Brand concisely</strong> — the site name and a delimiter, rather than a long slogan on every page.</li>
+<li><strong>Your offer disappears.</strong> A rewrite favours description over persuasion. If your title said &ldquo;fixed-price bookkeeping&rdquo; and Google serves &ldquo;Bookkeeping&rdquo;, the reason to choose you is gone from the result.</li>
+<li><strong>Your brand can vanish.</strong> The site-name duplication rule exists precisely so Google can drop it.</li>
+<li><strong>The result stops matching your ad and your page.</strong> A rewritten title that differs from the headline on the landing page reads as a bait-and-switch, even when the page itself is fine.</li>
+<li><strong>You cannot fix it directly.</strong> Google states plainly that it cannot &ldquo;manually change title links for individual sites&rdquo;. There is no support ticket that renames your result.</li>
+<li><strong>The fault repeats.</strong> A rewrite caused by a template bug fires on every page built from that template, so one bad field becomes fifty bad results.</li>
 </ul>
-<p>There is no official length limit, but the title link is truncated to fit the device, so the useful part belongs at the front.</p>
-<h2>When Google substitutes its own title</h2>
-<p>The same guide lists the cases where a title link may be built from the page instead of from your markup: a half-empty title element, an obsolete title on a page that is reused and never updated, an inaccurate title, boilerplate titles shared across pages, a page with no clear main title, a title in a different writing system from the page, and a title that duplicates the site name.</p>
-<p>Each of those is a template bug rather than a wording problem, which is why title faults repeat across a whole section of a site.</p>
-<h2>Snippets and meta descriptions</h2>
-<p>A <a href="https://developers.google.com/search/docs/appearance/snippet">snippet</a> is created from the page content, and Google will use the <code>&lt;meta name="description"&gt;</code> tag when it describes the page better than the surrounding text. The guidance asks for a <strong>unique description on each page</strong>, notes that site-level descriptions belong on the main page, and confirms that there is no limit on length even though the displayed snippet is truncated.</p>
-<p>Write it as a plain summary in the words a customer would use; it is also the text an AI assistant tends to read before deciding whether the page answers.</p>
-<h2>What to check on your own site</h2>
-<p>Open the source of your home page and two service pages. Confirm each carries a title element and a meta description, that the wording differs between them, and that none of the issues above apply. Then read the title Google is actually serving for the same URLs: a rewritten title or a missing description points at the template rather than the copy.</p>
-<p>That review is what the <a href="https://kreslack07.github.io/krk-reviews/shop.html">AI and SEO website audit</a> returns as a ranked fix list: per-template title and description rewrites, plus the markup that produces them.</p>
+<p>None of that is a reason to panic about a single rewritten title. It is a reason to fix the cause rather than the symptom, and to stop treating the title element as copy that only has to be written once.</p>
+
+<h2>How to write a title that survives rewriting</h2>
+<p>The documented practices are short and, read closely, all point the same way: make the title an accurate description of this specific page, and Google has no reason to substitute anything for it.</p>
+<ul>
+<li><strong>Every page gets a title</strong> in the <code>&lt;title&gt;</code> element. No exceptions for legal pages, tag archives or paginated views.</li>
+<li><strong>Descriptive and concise.</strong> Avoid vague descriptors such as &ldquo;Home&rdquo; for the home page or &ldquo;Profile&rdquo; for a person's profile, and avoid &ldquo;unnecessarily long or verbose text&rdquo;.</li>
+<li><strong>No keyword stuffing.</strong> Google's words: &ldquo;there's no reason to have the same words or phrases appear multiple times&rdquo;, and titles like &ldquo;Foobar, foo bar, foobars, foo bars&rdquo; do not help the user.</li>
+<li><strong>No repeated or boilerplate text.</strong> Titling every page &ldquo;Cheap products for sale&rdquo; makes pages impossible to tell apart. Long titles that vary by a single word are the same problem wearing a disguise.</li>
+<li><strong>Brand concisely.</strong> The home page is a reasonable place for a longer descriptor; elsewhere, use the site name at the beginning or end, separated &ldquo;with a delimiter such as a hyphen, colon, or pipe&rdquo;.</li>
+<li><strong>Make the main title obvious</strong> on the page itself, not only in the source.</li>
+<li><strong>Match the language and writing system</strong> of the page's primary content.</li>
+<li><strong>Leave flight prices out of titles.</strong> Google says its systems &ldquo;will likely not show price information when generating title links for flight pages&rdquo;, because fares change too quickly to stay accurate.</li>
+</ul>
+<p>On length, the documentation is specific and is routinely misquoted: &ldquo;While there's no limit on how long a <code>&lt;title&gt;</code> element can be, the title link is truncated in Google Search results as needed, typically to fit the device width.&rdquo; There is no character target to hit. There is only a truncation behaviour, and one practical implication: the part that identifies the page belongs at the front, ahead of the brand and ahead of anything optional. Keeping our own titles to a tight, consistent shape is a house preference of ours, not a rule Google publishes, and we would not want you to treat it as one.</p>
+<p>The same logic governs the description. A <a href="https://developers.google.com/search/docs/appearance/snippet">snippet</a> is created from page content, and Google uses the <code>&lt;meta name="description"&gt;</code> tag when it &ldquo;might give users a more accurate description of the page than content taken directly from the page&rdquo;. The documented asks are a unique description on each page, site-level descriptions confined to the main page, relevant detail such as author, date or price, and no long strings of keywords. On length: &ldquo;There's no limit on how long a meta description can be, but the snippet is truncated in Google Search results as needed, typically to fit the device width.&rdquo;</p>
+<p>Write it as a plain summary in the words a customer would use, and include the specifics a buyer wants to see before clicking: what it is, who it is for, what it costs, and where you are. That description is also the text an AI assistant tends to read when deciding whether the page answers a question, which is the subject of <a href="how-do-i-get-my-business-into-ai-answers-2026.html">getting your business into AI answers</a>.</p>
+
+<h2>A title element is not an H1</h2>
+<p>They usually contain the same words, which is why they get treated as one job. They are not.</p>
+<ul>
+<li>The <strong>title element</strong> is metadata. It appears in the browser tab, in bookmarks, in the search result, and in the <code>og:title</code> that social platforms read. It is never visible on the page itself.</li>
+<li>The <strong>H1</strong> is the page's visible main heading. It is read by a person who has already arrived.</li>
+</ul>
+<p>Google uses both as sources for the title link, and the &ldquo;no clear main title&rdquo; trigger shows what happens when the page's most prominent heading and the title element disagree: Google picks one. So they should agree in substance. They should not be identical by accident of a template that prints the same string into both places, because the H1 then carries no information the title did not already give, and a page whose heading is only a repeat of its tab label has no visible headline at all.</p>
+<p>Practically: write the title element for a person scanning ten results, with the brand compressed to a suffix. Write the H1 for a person who has landed and wants confirmation they are in the right place. Where a page has several headings of the same visual weight, the H1 stops doing its job, and that is the template issue behind many rewrites on content-heavy sites. A quick check on any page: hide the brand suffix and ask whether the remaining words still tell you what the page is for. If they do not, the title is doing decorative work.</p>
+
+<h2>How to audit your titles in bulk</h2>
+<p>Do not open pages one at a time. Titles fail in patterns, and patterns only show up in a list.</p>
+<ol>
+<li><strong>Extract every title and description.</strong> From a crawl, or with <code>curl</code> over your sitemap, pull <code>url</code>, <code>&lt;title&gt;</code> and <code>&lt;meta name="description"&gt;</code> into a spreadsheet. That step is most of the audit; everything after it is reading.</li>
+<li><strong>Sort the title column alphabetically.</strong> Duplicates and near-duplicates land next to each other. Any block of identical titles is a micro-boilerplate fault waiting to be rewritten.</li>
+<li><strong>Search the title column for your brand name.</strong> Note where it appears and whether the delimiter is consistent. Inconsistent branding is the signature of pages built at different times by different hands.</li>
+<li><strong>Search for years, prices and &ldquo;best&rdquo;.</strong> Anything with a date needs an owner and a review date. Anything with a price needs to still be true on the page.</li>
+<li><strong>Look for empty or near-empty titles.</strong> A title that is only a separator plus a brand is the half-empty case, and it is almost always a broken CMS field rather than a decision.</li>
+<li><strong>Compare the served title with the source title.</strong> Search Console shows what Google is actually using. Where the two differ, identify which documented trigger applies, because that is the fix. <a href="search-console-performance-report-first-10-wins.html">Reading the performance report</a> is where the served titles surface first.</li>
+<li><strong>Check descriptions separately.</strong> A missing description is not an error, but a page with no description and thin content is competing for a snippet assembled from whatever text happens to be on it.</li>
+</ol>
+<p>Order the work by what unblocks the most pages. If the crawl is showing pages that are discovered but never fetched, fix that before the copy &mdash; see <a href="discovered-vs-crawled-currently-not-indexed.html">discovered versus crawled</a> and <a href="why-wont-google-show-my-website-2026.html">why Google will not show your site</a>. A perfect title on a page Google will not fetch changes nothing. The same applies to duplicate URLs handled with <a href="canonical-tags-duplicate-urls-small-business.html">canonical tags</a>, to pages that only render with <a href="javascript-rendering-google-sees-empty-page.html">JavaScript</a>, and to internal links that give Google nothing useful to use as anchor text &mdash; covered in <a href="internal-linking-small-business-sites.html">internal linking</a> and <a href="url-structure-best-practices-small-business.html">URL structure</a>. If two of your pages are chasing the same phrase, that is <a href="keyword-cannibalisation-small-business.html">keyword cannibalisation</a> and it will show up in the title column as two near-identical entries.</p>
+
+<h2>What to do when a rewrite is wrong</h2>
+<p>Work through this in order. The first three steps resolve most cases and none of them involve contacting anyone.</p>
+<ol>
+<li><strong>Check whether your page has one of the documented issues.</strong> Google's own advice is to &ldquo;check whether your page has one of the issues that Google adjusts for&rdquo;. Most complaints turn out to be a half-empty title or a duplicate across a template.</li>
+<li><strong>Ask whether Google's version is better for the query.</strong> The same guidance says to &ldquo;consider whether the title link in search results is a better fit for the query&rdquo;. Sometimes a rewrite is a free improvement, and rewriting it back is the wrong move.</li>
+<li><strong>Fix the source, then wait for a recrawl.</strong> Correct the template, request a recrawl, and allow for the documented few days to a few weeks. Checking hourly is not a diagnostic.</li>
+<li><strong>Reduce the inputs Google can disagree with.</strong> If the H1, the <code>og:title</code> and the title element say three different things, you have handed Google three candidates and invited it to choose.</li>
+<li><strong>Do not try to force it.</strong> There is no manual override. The documented route for discussion is the Google Search Central Help Community; there is no mechanism to have a specific title link set on request.</li>
+</ol>
+<p>The general rule: a rewrite is feedback about the page, not an attack on it. Google is telling you that something else on the page described it more accurately than your title did. That is a bug report you can act on, and it is usually cheaper to act on than to argue with.</p>
+<p>Titles and descriptions are the cheapest thing on a site to fix and the only thing a customer sees before deciding whether to click. They are also downstream of everything else: if the page is not crawled, not indexed, or renders empty, the title is decoration. Our <a href="ai-seo-website-audit.html">48-hour AI and SEO website audit</a> returns this as a ranked list &mdash; per-template title and description rewrites, the markup that produces them, and the crawl and indexation issues that stop them being seen. If you would rather check the scope first, the <a href="shop.html">audit product page</a> sets out exactly what is inspected.</p>
     </article>
     <section class="cta-box">
       <h2>Want Us to Run Every Check on Your Site in 48 Hours?</h2>
