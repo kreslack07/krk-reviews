@@ -97,9 +97,23 @@
       <h2>Want Us to Run Every Check on Your Site in 48 Hours?</h2>
       <p>Order a full technical SEO, Core Web Vitals, schema markup, and AI-search readiness (AEO/GEO) audit for one fixed price of <strong>$49 AUD</strong> — or grab the free 27-point PDF checklist first.</p>
       <a class="btn-primary" href="https://buy.stripe.com/9B67sL5ZA8b76M7bgI67S02">Order the 48-Hour AI &amp; SEO Audit — A$49 AUD</a>
-      <a class="btn-secondary" href="lead-magnets/automation-audit-checklist.pdf">Download Free Checklist (PDF)</a>
+      <a class="btn-secondary" href="#free-resource">Download Free Checklist (PDF)</a>
     </section>
   </main>
+        <div id="free-resource" style="background:#1a1a2e;border:1px solid #007cba;border-radius:12px;padding:26px;margin:40px 0;text-align:center;">
+            <h3 style="color:#fff;margin:0 0 8px;">Get the free copy by email</h3>
+            <p style="color:#cbd5e1;margin:0 0 14px;">Sent once, with the updates I publish when something changes. No drip sequence.</p>
+            <form class="krk-klaviyo-subform" onsubmit="event.preventDefault();var f=this,em=(f.querySelector('input[type=email]').value||'').trim(),cb=f.querySelector('input[type=checkbox]'),msg=f.querySelector('.krk-form-msg');if(!em||em.indexOf('@')<1){msg.textContent='Enter a valid email.';return false;}if(cb&&!cb.checked){msg.textContent='Please tick consent first.';return false;}msg.textContent='Submitting...';fetch('https://a.klaviyo.com/client/subscriptions/?company_id=RgKw4X',{method:'POST',headers:{'Content-Type':'application/json','revision':'2024-10-15'},body:JSON.stringify({data:{type:'subscription',attributes:{custom_source:'krk-reviews-resource',profile:{data:{type:'profile',attributes:{email:em,properties:{consent_source:'krk-subpage-checkbox',consent_at:new Date().toISOString()}}}}},relationships:{list:{data:{type:'list',id:'VfNyH7'}}}}})}).then(function(){msg.textContent='Unlocked: ';var a=document.createElement('a');a.href='https://kreslack07.github.io/krk-reviews/lead-magnets/automation-audit-checklist.pdf';a.textContent='Download the PDF';a.style.color='#38bdf8';a.style.fontWeight='700';msg.appendChild(a);}).catch(function(){msg.textContent='';var a=document.createElement('a');a.href='https://kreslack07.github.io/krk-reviews/lead-magnets/automation-audit-checklist.pdf';a.textContent='Download the PDF';a.style.color='#38bdf8';a.style.fontWeight='700';msg.appendChild(a);});return false;">
+              <input type="email" name="email" placeholder="you@business.com.au" aria-label="Email address" required style="padding:11px 12px;border:1px solid #374151;border-radius:6px;background:#0a0a0a;color:#fff;min-width:220px;">
+              <button type="submit" style="padding:11px 18px;background:#007cba;color:#fff;border:none;border-radius:6px;font-weight:700;cursor:pointer;">Email me the PDF</button>
+              <div style="margin-top:8px;font-size:0.78rem;color:#94a3b8;">
+                <label><input type="checkbox" required> I consent to receive the free resource &amp; updates from KRK Digital Products (ABN 71 770 320 895). Unsubscribe anytime.</label>
+              </div>
+              <div class="krk-form-msg" role="status" style="margin-top:8px;font-size:0.85rem;color:#34d399;"></div>
+            </form>
+        </div>
+
+
   <footer>
     <p>&copy; 2026 KRK Digital Products (ABN 71 770 320 895) &middot; <a href="index.html">Storefront</a> &middot; <a href="ai-seo-website-audit.html">Website Audit ($49 AUD)</a></p>
   </footer>
