@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+<!-- krk-analytics -->
+<script async src="/krk-reviews/krk-analytics.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagination, Load More and Infinite Scroll: What Google Actually Crawls | KRK</title>
+  <meta name="description" content="Google's pagination guide explains why load-more buttons and infinite scroll hide your products: crawlers don't click buttons. The unique-URL, sequential-link and canonical rules that fix it.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kreslack07.github.io/krk-reviews/pagination-load-more-infinite-scroll-google-indexing.html">
+  <meta property="og:title" content="Pagination, Load More and Infinite Scroll: What Google Actually Crawls">
+  <meta property="og:description" content="Google's pagination guide: crawlers don't click buttons. The unique-URL, sequential-link and canonical rules that get the rest of your list indexed.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://kreslack07.github.io/krk-reviews/pagination-load-more-infinite-scroll-google-indexing.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Pagination, Load More and Infinite Scroll: What Google Actually Crawls",
+  "description": "Google's pagination guide explains why load-more buttons and infinite scroll hide your products: crawlers don't click buttons.",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "author": {
+    "@type": "Organization",
+    "name": "KRK Digital Products",
+    "url": "https://kreslack07.github.io/krk-reviews/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "KRK Digital Products",
+    "url": "https://kreslack07.github.io/krk-reviews/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kreslack07.github.io/krk-reviews/pagination-load-more-infinite-scroll-google-indexing.html"
+  }
+}
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #e5e7eb; line-height: 1.7; }
+    .nav { background: #111827; border-bottom: 1px solid #1f2937; padding: 14px 20px; }
+    .nav-inner { max-width: 860px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav a { color: #38bdf8; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 36px 20px 60px; }
+    h1 { font-size: 2.1rem; line-height: 1.25; color: #ffffff; margin-bottom: 14px; }
+    .byline { font-size: 0.9rem; color: #9ca3af; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid #1f2937; }
+    article h2 { font-size: 1.45rem; color: #ffffff; margin: 32px 0 12px; }
+    article h3 { font-size: 1.15rem; color: #38bdf8; margin: 22px 0 8px; }
+    article p { margin-bottom: 16px; color: #d1d5db; }
+    article ul, article ol { margin: 0 0 18px 24px; color: #d1d5db; }
+    article li { margin-bottom: 8px; }
+    article code { background: #1f2937; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; color: #93c5fd; }
+    article pre { background: #111827; border: 1px solid #1f2937; padding: 16px; border-radius: 8px; overflow-x: auto; margin-bottom: 18px; }
+    article blockquote { border-left: 3px solid #007cba; padding-left: 16px; color: #9ca3af; margin: 18px 0; }
+    article a { color: #38bdf8; }
+    .cta-box { margin-top: 40px; background: linear-gradient(135deg, #141428 0%, #1e1b4b 100%); border: 1px solid #4338ca; border-radius: 12px; padding: 28px; }
+    .cta-box h2 { color: #ffffff; font-size: 1.4rem; margin-bottom: 10px; }
+    .cta-box p { color: #cbd5e1; margin-bottom: 18px; }
+    .btn-primary { display: inline-block; padding: 12px 24px; background: #635bff; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 700; margin-right: 10px; margin-bottom: 8px; }
+    .btn-secondary { display: inline-block; padding: 12px 20px; background: #0f172a; color: #38bdf8; border: 1px solid #38bdf8; text-decoration: none; border-radius: 6px; font-weight: 600; margin-bottom: 8px; }
+    footer { text-align: center; padding: 28px 20px; color: #6b7280; font-size: 0.85rem; border-top: 1px solid #1f2937; }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">&larr; KRK Digital Products &amp; Services</a>
+      <a href="ai-seo-website-audit.html">48-Hour AI &amp; SEO Website Audit ($49 AUD) &rarr;</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    <h1>Pagination, Load More and Infinite Scroll: What Google Actually Crawls</h1>
+    <div class="byline">Published 2026-11-29 &middot; By KRK Digital Products (ABN 71 770 320 895, Australia)</div>
+    <article>
+<p>If your shop or blog shows a long list in chunks &mdash; page numbers, a &ldquo;load more&rdquo; button, or infinite scroll &mdash; there is a real chance that only the first screenful is indexed. Google has a dedicated page about it, and the reason is simple: the rest of the list is often invisible to a crawler.</p>
+<h2>The three patterns, and what each one costs</h2>
+<p>Google&rsquo;s <a href="https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading">pagination guide</a> names the three UX patterns you can choose between. Pagination gives users &ldquo;insight into result size and current position&rdquo; but splits content across multiple pages and requires new page loads. &ldquo;Load more&rdquo; uses a single page, gives no sense of how much is left in large lists, and can&rsquo;t handle very large result sets. Infinite scroll is intuitive but Google notes it &ldquo;can lead to &lsquo;scrolling fatigue&rsquo; because of unclear result size&rdquo;. The crawl problem underneath all three is the same.</p>
+<h2>Crawlers don&rsquo;t click buttons</h2>
+<blockquote>Google generally crawls URLs found in the <code>href</code> attribute of <code>&lt;a&gt;</code> elements. Google&rsquo;s crawlers don&rsquo;t &ldquo;click&rdquo; buttons and generally don&rsquo;t trigger JavaScript functions that require user actions to update the current page contents.</blockquote>
+<p>That single sentence explains most &ldquo;my products aren&rsquo;t indexed&rdquo; cases. A grid that appends item 13&ndash;24 when someone taps &ldquo;Load more&rdquo; exposes those items to browsers and to nobody else, unless each item also has a crawlable link somewhere. Google&rsquo;s own remedy is to make the links real or to supply the URLs another way: use a sitemap file or a Google Merchant Center feed &ldquo;to help Google find all of the products on your site&rdquo;.</p>
+<h2>The pagination rules Google documents</h2>
+<ul>
+<li><strong>Link pages sequentially.</strong> Include links from each page to the following page with <code>&lt;a href&gt;</code> tags so Googlebot can find the subsequent pages. Linking every page back to the first page of the collection is also recommended, as a hint that the first page is the better landing page.</li>
+<li><strong>Give each page a unique URL</strong> &mdash; for example a <code>?page=n</code> query parameter. Google treats URLs in a paginated sequence as separate pages.</li>
+<li><strong>Don&rsquo;t canonicalise every page to page one.</strong> Google says to give each page its own canonical URL instead. Pointing page 4 at page 1 removes page 4 from the index.</li>
+<li><strong>Never paginate with URL fragments.</strong> Google ignores the text after a <code>#</code>. If the next-page link differs only by the fragment, Googlebot may treat it as the same page and not follow it.</li>
+<li><strong>Keep filters and sort orders out of the index</strong> (<code>?order=price</code> and friends), using a <code>noindex</code> robots meta tag or robots.txt patterns.</li>
+</ul>
+<h2>The check you can run in ten minutes</h2>
+<p>Search your site&rsquo;s brand plus a product name that only appears on page three of a listing, and see whether it is indexed. Then open the listing page, view source, and count how many item links are real <code>&lt;a href&gt;</code> elements. If the answer is &ldquo;none&rdquo;, the catalogue exists for shoppers and not for Google &mdash; and the same pattern usually repeats on brands, tags and category archives.</p>
+<p>That gap is exactly what the fixed-price <a href="https://kreslack07.github.io/krk-reviews/shop.html">48-hour AI &amp; SEO bundle on the shop page</a> measures: what Google can actually reach, what it has indexed, and the smallest set of changes that closes the distance.</p>
+    </article>
+    <section class="cta-box">
+      <h2>Want Every One of These Checks Run on Your Site in 48 Hours?</h2>
+      <p>Order the 48-hour AI &amp; SEO website audit for one fixed price of <strong>A$49 AUD</strong> — technical SEO, Core Web Vitals, schema markup, on-page copy with replacement titles and descriptions, and AI-search readiness. Done in 48 hours, no retainer, or take the free checklist first.</p>
+      <a class="btn-primary" href="https://buy.stripe.com/9B67sL5ZA8b76M7bgI67S02">Order the 48-Hour AI &amp; SEO Audit — A$49 AUD</a>
+      <a class="btn-secondary" href="https://kreslack07.github.io/krk-reviews/shop.html">See the Full Price List on shop.html</a>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 KRK Digital Products (ABN 71 770 320 895) &middot; <a href="index.html">Storefront</a> &middot; <a href="ai-seo-website-audit.html">Website Audit ($49 AUD)</a> &middot; <a href="shop.html">All Packs</a></p>
+  </footer>
+</body>
+</html>

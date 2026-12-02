@@ -1,0 +1,75 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1687 >>
+stream
+BT /F2 22 Tf 1 0 0 1 56 746 Tm (Automation Audit Checklist) Tj ET
+BT /F1 12 Tf 1 0 0 1 56 726 Tm (12 questions to answer before you automate a process) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 700 Tm (KRK Digital Products  |  ABN 71 770 320 895) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 686 Tm (kreslack07.github.io/krk-reviews) Tj ET
+0.06 0.4 0.73 RG 1 w 56 682 m 539 682 l S
+BT /F2 13 Tf 1 0 0 1 56 660 Tm (Before you automate anything) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 643 Tm ([  ]  1. We can write down this process in numbered steps, in order, without arguing about it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 626 Tm ([  ]  2. We know how often it runs \(daily / weekly / per order\) and what triggers it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 609 Tm ([  ]  3. One person owns the output. If it goes wrong, we know who notices.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 592 Tm ([  ]  4. The input is already digital. If a human types it off paper first, automate that step last.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 578 Tm (       last.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 561 Tm ([  ]  5. We know the current cost in hours per week, so the saving can be measured later.) Tj ET
+BT /F2 13 Tf 1 0 0 1 56 535 Tm (Choosing which process to automate first) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 518 Tm ([  ]  6. It is repetitive and rule-based, not judgement-based.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 501 Tm ([  ]  7. It touches money, a customer, or a deadline ó so an error is visible, not silent.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 484 Tm ([  ]  8. It fails safely: if the automation stops, work queues up instead of disappearing.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 467 Tm ([  ]  9. It needs no approval from someone who is never at a screen.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1139 >>
+stream
+BT /F2 16 Tf 1 0 0 1 56 742 Tm (Automation Audit Checklist \(continued\)) Tj ET
+BT /F2 13 Tf 1 0 0 1 56 716 Tm (After it goes live) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 699 Tm ([  ]  10. A human reviews the first ten runs before it runs unattended.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 682 Tm ([  ]  11. Every failure writes a record we can read ó not a silent skip.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 60 665 Tm ([  ]  12. Re-running the same input twice cannot double-send, double-charge or duplicate a record.) Tj ET
+BT /F2 13 Tf 1 0 0 1 56 631 Tm (What to do with this) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 613 Tm (Answer all twelve for one process. Any blank is the work to do before automating it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 597 Tm (Questions 9 and 12 are the two that cause real damage when skipped.) Tj ET
+BT /F1 10 Tf 1 0 0 1 56 581 Tm () Tj ET
+BT /F1 10.5 Tf 1 0 0 1 56 563 Tm (Want this run against your own process list? Reply to any KRK email.) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 537 Tm (Kenneth Frew  |  KRK Digital Products  |  ABN 71 770 320 895) Tj ET
+BT /F1 8.5 Tf 1 0 0 1 56 523 Tm (Free to share. Not legal, tax or financial advice.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000002201 00000 n 
+0000002337 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+3528
+%%EOF
